@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GulfReady | Arabic for Shopify stores selling to the Gulf</title>
+<meta name="claude:search" content="A landing page for an Arabic localization service for Shopify stores selling to Saudi Arabia and the UAE. Visitors flip a live product card between English, app-translated Arabic and native Arabic, price their store with a slider and request a free check by email. Bright electric-blue, yellow, coral and green bands and large Arabic lettering. A service sales page or agency website with a pricing calculator.">
+<meta name="description" content="Native-reviewed Arabic for Shopify brands selling into Saudi Arabia and the UAE. Arabic SEO, right-to-left fixes, one-click CSV import.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d0f1a);--ink:light-dark(#111111,#f2f2f5);--soft:light-dark(#5d5d66,#a9abb8);
+  --line:light-dark(#e6e6ea,#262a3d);--panel:light-dark(#f4f5f8,#161a2b);
+  --blue:#2343ff;--yellow:#ffd23f;--coral:#ff3d6e;--mintv:#00c27a;--blue-ink:#fff;--pink:#ffe1e6;--red:light-dark(#c2283f,#ff7a8c);
+  --mint:light-dark(#dff5ea,#12301f);--green:light-dark(#0b7a43,#5fd69a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.ar{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
+a{color:var(--blue)}
+.in{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:12px}
+.lede{color:var(--soft);max-width:60ch;margin-bottom:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--blue);color:var(--blue-ink);font-weight:700;font-size:16px;font-family:inherit;text-decoration:none;border:2px solid var(--blue);cursor:pointer}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:20px;height:64px}
+.brand{font-weight:800;font-size:21px;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px;margin-inline-end:auto}
+.brand b{font-family:"IBM Plex Sans Arabic";background:var(--coral);color:#fff;border-radius:8px;width:32px;height:32px;display:grid;place-items:center;font-size:18px}
+nav a.l{color:var(--ink);text-decoration:none;font-weight:500}
+@media(max-width:700px){nav a.l{display:none}}
+</style>
+<nav><div class="in">
+  <a class="brand" href="#"><b>ض</b>GulfReady</a>
+  <a class="l" href="#demo">See the difference</a>
+  <a class="l" href="#price">Price your store</a>
+  <a class="btn" href="#check">Free check</a>
+</div></nav>
+
+<style>
+.heroband{background:var(--blue);color:#fff}
+.heroband .hero p,.heroband .facts div{color:#dfe4ff}.heroband .facts{border-color:#ffffff40}.heroband .facts strong{color:#fff}
+.heroband h1 .ar{color:var(--yellow)}
+.heroband .btn{background:var(--yellow);border-color:var(--yellow);color:#111}.heroband .btn.line{background:transparent;border-color:#fff;color:#fff}
+.heroband .demo{background:#ffffff22}.heroband .tabs{background:#fff}.heroband .tabs button{color:#444}.heroband .tabs button[aria-selected=true]{background:var(--coral);color:#fff}
+.heroband .card{background:#fff;color:#111}.heroband .notes{color:#fff}.heroband .notes li::marker{color:var(--yellow)}.heroband .notes .ok{color:var(--yellow)}
+.heroband .meta .sub{color:#666}.heroband .cart{background:#111;color:#fff}.heroband .ship{color:#0b7a43}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;padding:56px 20px 72px}
+.hero h1{font-size:clamp(38px,5vw,60px);margin-bottom:20px}
+.hero h1 .ar{display:block;font-weight:700;font-size:.82em;margin-top:6px;letter-spacing:0}
+.hero p{font-size:19px;color:var(--soft);max-width:34ch;margin-bottom:28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.facts div{font-size:14px;color:var(--soft)}.facts strong{display:block;font-size:24px;color:var(--ink)}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:36px}.hero p{max-width:none}}
+
+/* demo */
+.demo{background:var(--panel);border-radius:24px;padding:20px}
+.tabs{display:flex;background:var(--bg);border-radius:999px;padding:4px;gap:4px;margin-bottom:16px}
+.tabs button{flex:1;min-height:44px;border:0;border-radius:999px;background:transparent;color:var(--soft);font-weight:600;font-size:14.5px;font-family:inherit;cursor:pointer;padding:0 8px}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.card{background:var(--bg);border-radius:18px;padding:20px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;transition:opacity .2s}
+.card.fade{opacity:0}
+.card[dir=rtl] .meta{text-align:right}
+.shot{background:var(--pink);border-radius:14px;display:grid;place-items:end center;padding-bottom:14px;min-height:170px}
+.bottle{width:52px;height:96px;position:relative;background:#e98fa0;border-radius:10px 10px 14px 14px}
+.bottle::before{content:"";position:absolute;width:20px;height:26px;background:#2b2b2b;left:16px;top:-24px;border-radius:5px 5px 2px 2px}
+.bottle::after{content:"";position:absolute;inset:26px 8px auto;height:30px;background:#fff;border-radius:4px;opacity:.85}
+.meta h3{font-size:22px;line-height:1.25;margin-bottom:4px}
+.meta .sub{color:var(--soft);font-size:14.5px;margin-bottom:10px}
+.meta .desc{font-size:15.5px;margin-bottom:14px}
+.price{font-weight:800;font-size:20px;margin-bottom:12px}
+.chips{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.chips span{border:1.5px solid var(--line);border-radius:8px;padding:4px 12px;font-size:14px}
+.chips span:first-child{border-color:var(--ink)}
+.cart{width:100%;min-height:44px;border:0;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;font-size:15px;font-family:inherit}
+.ship{font-size:13px;color:var(--green);margin-top:8px}
+.cart mark{color:#111}
+mark{background:var(--pink);color:inherit;border-bottom:2px solid var(--red);border-radius:3px;padding:0 2px;cursor:help}
+mark sup{color:var(--red);font:700 11px "Schibsted Grotesk";margin-inline-start:2px}
+.notes{margin-top:14px;min-height:88px;font-size:14.5px}
+.notes ol{padding-inline-start:20px;display:grid;gap:4px}
+.notes li::marker{color:var(--red);font-weight:700}
+.notes .ok{color:var(--green);font-weight:600}
+@media(max-width:480px){.card{grid-template-columns:1fr}.shot{min-height:140px}}
+</style>
+<div class="heroband"><header class="in hero">
+  <div>
+    <h1>Gulf shoppers can tell your Arabic was machine-made.<span class="ar" lang="ar" dir="rtl">ونحن نصلحها.</span></h1>
+    <p>A native Arabic speaker reviews your Shopify store's Arabic, adds the search terms Saudi and Emirati shoppers actually type, and fixes the right-to-left layout. You get one file to import.</p>
+    <div class="row">
+      <a class="btn" href="#check">Get a free check of your store</a>
+      <a class="btn line" href="#price">Price my store</a>
+    </div>
+    <div class="facts">
+      <div><strong>5 days</strong>for 50 products</div>
+      <div><strong>1 file</strong>imported in Shopify</div>
+      <div><strong>14 days</strong>of free corrections</div>
+    </div>
+  </div>
+
+  <div class="demo" id="demo">
+    <div class="tabs" role="tablist" aria-label="Choose a version of the product page">
+      <button role="tab" aria-selected="false" data-v="en">English</button>
+      <button role="tab" aria-selected="true" data-v="mt">App translation</button>
+      <button role="tab" aria-selected="false" data-v="gr">GulfReady</button>
+    </div>
+    <div class="card" id="card" dir="rtl" lang="ar">
+      <div class="shot" aria-hidden="true"><div class="bottle"></div></div>
+      <div class="meta" id="meta"></div>
+    </div>
+    <div class="notes" id="notes" aria-live="polite"></div>
+  </div>
+</header></div>
+
+<style>
+.yel{background:var(--yellow);color:#111;border:0}.yel .lede,.yel .fix p{color:#3d3520}.yel .fix div{border-color:#111}.yel .fix s{color:#c4002f}
+.fix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fix div{border-top:4px solid var(--ink);padding-top:16px;display:flex;flex-direction:column}
+.fix h3{font-size:20px;margin-bottom:8px}
+.fix p{color:var(--soft);font-size:15.5px}
+.fix .ar{display:block;font-size:24px;color:var(--ink);margin-top:auto;padding-top:14px}
+.fix s{color:var(--red)}
+@media(max-width:800px){.fix{grid-template-columns:1fr}}
+</style>
+<section class="yel">
+  <div class="in">
+    <h2>Three things apps get wrong</h2>
+    <p class="lede">Translation apps move words. They can't tell which words make a Gulf shopper trust a store and pay.</p>
+    <div class="fix">
+      <div><h3>Literal idioms</h3><p>“Game changer” becomes a sentence about changing a game.</p><span class="ar" dir="rtl" lang="ar"><s>مغير اللعبة</s> ← يُحدث فرقًا</span></div>
+      <div><h3>Words nobody searches</h3><p>Dictionary Arabic instead of the term shoppers type into Google, so your Arabic pages never rank.</p><span class="ar" dir="rtl" lang="ar"><s>مصل</s> ← سيروم</span></div>
+      <div><h3>Broken right-to-left</h3><p>Buttons left in English, prices and sizes flipped, arrows pointing backwards. You get a list of every one.</p><span class="ar" dir="rtl" lang="ar"><s>Add to cart</s> ← أضف إلى السلة</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+.steps li{counter-increment:s;padding:0 20px 0 0;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--coral);color:#fff;font-weight:800;margin-bottom:14px;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;top:20px;left:40px;right:0;height:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps span{color:var(--soft);font-size:15px}
+@media(max-width:800px){.steps{grid-template-columns:1fr;gap:20px}.steps li::after{display:none}}
+</style>
+<section>
+  <div class="in">
+    <h2>No calls, no store access</h2>
+    <p class="lede">Your theme and settings stay untouched. Everything goes through Shopify's own translation file.</p>
+    <ol class="steps">
+      <li><b>Export</b><span>Settings → Languages → Export. Shopify emails you a CSV.</span></li>
+      <li><b>Send it</b><span>Email the CSV to us with any brand terms to keep in English.</span></li>
+      <li><b>We localize</b><span>A native speaker reviews every line and adds Arabic SEO titles.</span></li>
+      <li><b>Import</b><span>Settings → Languages → Import. Your Arabic store is live.</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:stretch}
+.ctrl,.quote{border-radius:22px;padding:28px}
+.ctrl{background:var(--panel)}
+.ctrl label{display:block;font-weight:700;margin-bottom:6px}
+.count{font-size:56px;font-weight:800;line-height:1;margin:8px 0 14px}
+.count small{font-size:18px;color:var(--soft);font-weight:500}
+input[type=range]{width:100%;accent-color:var(--coral);height:32px}
+.ticks{display:flex;justify-content:space-between;color:var(--soft);font-size:13px;margin-bottom:24px}
+.toggle{display:flex;gap:14px;align-items:flex-start;background:var(--bg);border-radius:14px;padding:16px;cursor:pointer}
+.toggle input{width:22px;height:22px;accent-color:var(--blue);margin-top:2px;flex:none}
+.toggle span{color:var(--soft);font-size:14.5px;display:block}
+.quote{background:var(--coral);color:#fff;display:flex;flex-direction:column}
+.quote .pk{font-size:15px;opacity:.85}
+.quote .big{font-size:64px;font-weight:800;line-height:1;margin:6px 0 4px}
+.quote ul{list-style:none;margin:18px 0 24px;display:grid;gap:8px;font-size:15.5px;flex:1}
+.quote li::before{content:"✓  ";font-weight:800}
+.quote .btn{background:#111;color:#fff;border-color:#111}
+.quote .fine{font-size:13px;opacity:.85;margin-top:12px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.plans div{border:1.5px solid var(--line);border-radius:16px;padding:18px;cursor:pointer}
+.plans div.on{border-color:var(--coral);box-shadow:inset 0 0 0 1px var(--coral);background:#ff3d6e12}
+.plans b{font-size:17px}.plans em{font-style:normal;font-weight:800;float:right}
+.plans p{color:var(--soft);font-size:14px;margin-top:4px}
+@media(max-width:860px){.calc,.plans{grid-template-columns:1fr}}
+</style>
+<section id="price">
+  <div class="in">
+    <h2>Price your store in 5 seconds</h2>
+    <p class="lede">Fixed prices, paid by PayPal or card through PayPal checkout. Move the slider to your product count.</p>
+    <div class="calc">
+      <div class="ctrl">
+        <label for="n">How many products in your store?</label>
+        <div class="count"><span id="nOut">60</span> <small>products</small></div>
+        <input id="n" type="range" min="10" max="400" step="5" value="60" aria-describedby="nOut">
+        <div class="ticks"><span>10</span><span>50</span><span>150</span><span>400</span></div>
+        <label class="toggle" for="care">
+          <input id="care" type="checkbox" checked>
+          <div><b>Add Arabic Care</b><span>Up to 25 new or changed products a month, 2 campaign pieces (Ramadan, White Friday), 48-hour turnaround. $75 for the first month, then $149/month. Cancel anytime.</span></div>
+        </label>
+      </div>
+      <div class="quote" aria-live="polite">
+        <div class="pk" id="pk">Catalog package</div>
+        <div class="big" id="total">$765</div>
+        <div class="pk" id="then">today, then $149/month for Care</div>
+        <ul id="incl"></ul>
+        <a class="btn" id="pay" href="https://www.paypal.me/HamzaAbuAisha" target="_blank" rel="noopener">Pay with PayPal</a>
+        <div class="fine">After paying, email your Shopify CSV to gulfready26@gmail.com. Work starts the same business day.</div>
+      </div>
+    </div>
+    <div class="plans" id="plans">
+      <div data-n="50"><b>Launch</b><em>$390</em><p>Up to 50 products · 5 business days</p></div>
+      <div data-n="150"><b>Catalog</b><em>$690</em><p>Up to 150 products · 7 business days</p></div>
+      <div data-n="25" data-care="only"><b>Care only</b><em>$149/mo</em><p>Store already in Arabic? Keep it right.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.mintb{background:var(--mintv);color:#fff;border:0}.mintb .lede,.mintb li{color:#eafff4}.mintb .big-ar{color:var(--yellow)!important}.mintb .ck li::before{color:var(--yellow)}
+.mintb form{background:#fff;color:#111}.mintb form input,.mintb form select{background:#fff;color:#111;border-color:#d6d6dc}.mintb .mail{color:#555}.mintb .mail button{background:#fff;color:#111}
+.ck{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px}
+.ck .big-ar{font-family:"IBM Plex Sans Arabic";font-size:clamp(64px,10vw,120px);font-weight:700;color:var(--blue);line-height:1;margin-bottom:16px}
+.ck ul{list-style:none;display:grid;gap:10px;margin-top:20px}
+.ck li{padding-inline-start:28px;position:relative}.ck li::before{content:"→";position:absolute;inset-inline-start:0;color:var(--blue);font-weight:800}
+form{background:var(--panel);border-radius:22px;padding:28px;display:grid;gap:16px}
+form label{font-weight:700;font-size:15px;display:grid;gap:6px}
+form input,form select{font-size:16px;font-family:inherit;min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.done{display:none;background:var(--mint);color:var(--green);border-radius:12px;padding:14px;font-size:15px}
+.done.on{display:block}
+.mail{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:15px;color:var(--soft)}
+.mail button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;min-height:36px;padding:0 14px;font-weight:600;font-size:14px;font-family:inherit;cursor:pointer}
+@media(max-width:860px){.ck{grid-template-columns:1fr;gap:24px}}
+</style>
+<section id="check" class="mintb">
+  <div class="in ck">
+    <div>
+      <div class="big-ar" lang="ar" dir="rtl" aria-hidden="true">مجانًا</div>
+      <h2>A free check of your store's Arabic</h2>
+      <p class="lede">Within one business day you get a one-page report on your homepage and one product page. Keep it whether you hire us or not.</p>
+      <ul>
+        <li>5 language errors, with the corrected Arabic</li>
+        <li>3 search terms Gulf shoppers use that your pages miss</li>
+        <li>Every right-to-left layout bug we spot</li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <label>Store URL<input id="store" name="store" type="url" placeholder="yourbrand.com" required></label>
+      <label>Your name<input id="fname" name="fname" type="text" autocomplete="name"></label>
+      <label>Work email<input id="email" name="email" type="email" autocomplete="email" required></label>
+      <label>Main market<select id="market" name="market"><option>Saudi Arabia</option><option>UAE</option><option>Both / whole GCC</option></select></label>
+      <button class="btn" type="submit">Send my free check request</button>
+      <div class="done" id="done">Your email app should open with the request filled in. Just press send. If it didn't open, email the same details to gulfready26@gmail.com.</div>
+      <div class="mail">Or email us: <strong>gulfready26@gmail.com</strong> <button type="button" id="copy">Copy</button></div>
+    </form>
+  </div>
+</section>
+
+<style>
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--coral);font-size:24px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--soft);margin-top:8px;max-width:70ch}
+footer{background:var(--ink);color:var(--bg);padding:40px 0}
+footer .in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer a{color:inherit}
+</style>
+<section>
+  <div class="in">
+    <h2>Questions</h2>
+    <details><summary>We already use a translation app. Why pay you?</summary><p>Keep the app. It's good at moving text around. We fix what it can't: tone, the search terms Gulf shoppers use, and layout bugs. Our file imports right over the app's output.</p></details>
+    <details><summary>Which Arabic do you write in?</summary><p>Clear Modern Standard Arabic for product pages, which reads naturally across the Gulf. For campaigns and emails, a warmer Gulf-friendly tone if you want it.</p></details>
+    <details><summary>Do you need access to my store?</summary><p>No. You export a CSV from Shopify and import the one we send back.</p></details>
+    <details><summary>Is my content safe?</summary><p>Your store text is used only to deliver your order. It's never sold or published. We draft with AI tools and a person reviews every line. Ask us which tools if your policy requires it.</p></details>
+    <details><summary>What if I'm not happy?</summary><p>You get unlimited corrections for 14 days. If a native Arabic speaker on your team finds our work worse than what you had, you get a full refund.</p></details>
+  </div>
+</section>
+
+<footer><div class="in">
+  <div><strong>GulfReady</strong> · Amman, Jordan · Arabic for brands selling to the Gulf</div>
+  <div><a href="mailto:gulfready26@gmail.com">gulfready26@gmail.com</a></div>
+</div></footer>
+
+<script>
+{
+const EMAIL='gulfready26@gmail.com', PAYPAL='https://www.paypal.me/HamzaAbuAisha';
+
+/* ---- live product demo ---- */
+const V={
+ en:{dir:'ltr',lang:'en',
+  html:`<h3>Rose Hydrating Serum</h3><div class="sub">30 ml · For dry skin</div><div class="desc">A game changer for dry skin. Locks in moisture for 24 hours.</div><div class="price">149 SAR</div><div class="chips"><span>30 ml</span><span>50 ml</span></div><button class="cart" tabindex="-1">Add to cart</button><div class="ship">Free shipping over 200 SAR</div>`,
+  notes:`<p>The original English page. Saudi shoppers mostly browse in Arabic, so this page loses many of them before they read a word.</p>`},
+ mt:{dir:'rtl',lang:'ar',
+  html:`<h3><mark title="Dictionary word">مصل<sup>1</sup></mark> الورد المرطب</h3><div class="sub">30 مل · للبشرة الجافة</div><div class="desc"><mark title="Idiom translated word by word">مغير اللعبة<sup>2</sup></mark> للبشرة الجافة. <mark title="Literal, meaningless">يقفل في الرطوبة<sup>3</sup></mark> لمدة 24 ساعة.</div><div class="price">SAR 149</div><div class="chips"><span>30 مل</span><span>50 مل</span></div><button class="cart" tabindex="-1" dir="ltr"><mark>Add to cart<sup>4</sup></mark></button><div class="ship">شحن مجاني على الطلبات أكثر من 200 ريال</div>`,
+  notes:`<ol><li><b>مصل</b> is the dictionary word. Shoppers search <b>سيروم</b>, so this page won't show up in Google.</li><li>“Game changer” translated word by word: “the changer of the game”.</li><li>“Locks in moisture” became “locks in the moisture”, which means nothing.</li><li>The button was never translated, a classic app gap.</li></ol>`},
+ gr:{dir:'rtl',lang:'ar',
+  html:`<h3>سيروم الورد المرطّب</h3><div class="sub">30 مل · للبشرة الجافة</div><div class="desc">يُحدث فرقًا حقيقيًا للبشرة الجافة، ويمنحها ترطيبًا يدوم 24 ساعة.</div><div class="price">149 ر.س</div><div class="chips"><span>30 مل</span><span>50 مل</span></div><button class="cart" tabindex="-1">أضف إلى السلة</button><div class="ship">شحن مجاني للطلبات فوق 200 ر.س</div>`,
+  notes:`<p class="ok">Reviewed by a native speaker.</p><p>Searchable product name, natural benefit copy, Arabic currency format and a translated button. The SEO title and meta description get the same treatment.</p>`}
+};
+const card=document.getElementById('card'),meta=document.getElementById('meta'),notes=document.getElementById('notes');
+const tabs=[...document.querySelectorAll('.tabs button')];
+function show(k,now){
+  const v=V[k],put=()=>{card.dir=v.dir;card.lang=v.lang;meta.innerHTML=v.html;notes.innerHTML=v.notes;card.classList.remove('fade')};
+  tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.v===k));
+  if(now)return put();
+  card.classList.add('fade');setTimeout(put,160);
+}
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.v)));
+show('mt',true);
+
+/* ---- price calculator ---- */
+const n=document.getElementById('n'),care=document.getElementById('care');
+const out={n:document.getElementById('nOut'),pk:document.getElementById('pk'),total:document.getElementById('total'),then:document.getElementById('then'),incl:document.getElementById('incl'),pay:document.getElementById('pay')};
+let careOnly=false;
+function calc(){
+  const c=+n.value;let name,price,days;
+  if(c<=50){name='Launch';price=390;days=5}
+  else if(c<=150){name='Catalog';price=690;days=7}
+  else{name='Catalog+';price=690+(c-150)*4;days=7+Math.ceil((c-150)/50)}
+  out.n.textContent=c;
+  let today,items;
+  if(careOnly){
+    today=149;out.pk.textContent='Arabic Care';out.then.textContent='per month, cancel anytime';
+    items=['Up to 25 new or changed products a month','2 campaign pieces a month','Monthly 15-point Arabic check','48-hour turnaround'];
+  }else{
+    today=price+(care.checked?75:0);
+    out.pk.textContent=name+' package'+(care.checked?' + Arabic Care':'');
+    out.then.textContent=care.checked?'today, then $149/month for Care':'one-time';
+    items=[`All ${c} products, menus, pages and checkout text`,'Arabic SEO titles and meta descriptions','Right-to-left bug report',`Delivered in ${days} business days`];
+    if(care.checked)items.push('Care month 1 at $75 (normally $149)');
+  }
+  out.total.textContent='$'+today.toLocaleString('en-US');
+  out.incl.innerHTML=items.map(t=>`<li>${t}</li>`).join('');
+  out.pay.href=`${PAYPAL}/${today}USD`;
+  out.pay.textContent=`Pay $${today.toLocaleString('en-US')} with PayPal`;
+  document.querySelectorAll('#plans div').forEach(d=>d.classList.toggle('on',careOnly?d.dataset.care==='only':(d.dataset.n==='50'?c<=50:d.dataset.n==='150'&&c>50)));
+}
+n.addEventListener('input',()=>{careOnly=false;calc()});
+care.addEventListener('change',()=>{careOnly=false;calc()});
+document.querySelectorAll('#plans div').forEach(d=>d.addEventListener('click',()=>{
+  careOnly=d.dataset.care==='only';
+  if(!careOnly){n.value=d.dataset.n==='50'?50:150}
+  calc();
+}));
+calc();
+
+/* ---- free check request ---- */
+const form=document.getElementById('form');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const store=document.getElementById('store'),email=document.getElementById('email');
+  if(!store.value.trim()){store.focus();return}
+  if(!email.value.includes('@')){email.focus();return}
+  const body=`Hi GulfReady,\n\nPlease send a free Arabic check for my store.\n\nStore: ${store.value.trim()}\nName: ${document.getElementById('fname').value.trim()}\nEmail: ${email.value.trim()}\nMain market: ${document.getElementById('market').value}\n`;
+  location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Free Arabic check: '+store.value.trim())}&body=${encodeURIComponent(body)}`;
+  document.getElementById('done').classList.add('on');
+});
+document.getElementById('copy').addEventListener('click',async e=>{
+  try{await navigator.clipboard.writeText(EMAIL);e.target.textContent='Copied'}catch(_){e.target.textContent='Select and copy'}
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
